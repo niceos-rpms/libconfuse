@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "patches": 1,
+    "sources": 1,
+    "total": 2
+  },
+  "items": [
+    {
+      "dst_name": "confuse-3.3.tar.gz",
+      "gost12": "4537d719830144b0fd1a60ceb75fdf9b48c4d7ea20d1169bce0d2044fc1a3cd8",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "confuse-3.3.tar.gz",
+      "remote_url": "https://github.com/martinh/libconfuse/releases/download/v3.3/confuse-3.3.tar.gz",
+      "sha256": "3a59ded20bc652eaa8e6261ab46f7e483bc13dad79263c15af42ecbb329707b8",
+      "size": 775369,
+      "token": "https://github.com/martinh/libconfuse/releases/download/v3.3/confuse-3.3.tar.gz",
+      "wanted": "confuse-3.3.tar.gz"
+    },
+    {
+      "dst_name": "d73777c2c3566fb2647727bb56d9a2295b81669b.patch",
+      "gost12": "5136c793a52a53608c3489decdf13c2f0753b0130e618dba0d7df3447aa14606",
+      "index": 0,
+      "kind": "Patch",
+      "pool_path": "d73777c2c3566fb2647727bb56d9a2295b81669b.patch",
+      "remote_url": null,
+      "sha256": "962c5aff84c7c3e58d1daeb3418e1d694942428b6cd7414ddd2557c501f38615",
+      "size": 691,
+      "token": "d73777c2c3566fb2647727bb56d9a2295b81669b.patch",
+      "wanted": "d73777c2c3566fb2647727bb56d9a2295b81669b.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "libconfuse",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "3.3-1",
+    "name": "libconfuse",
+    "release": "1",
+    "version": "3.3"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "libconfuse.spec",
+    "gost12": "195ed9d876d19af5b1ac4a608b00d325e0d726e6fa00041acea3748fcede7ec0",
+    "preprocessed_sha256": "384552e32435ddc79c30e06471808d1e836b69ab4fbff56092cd32ceacfa3a65",
+    "sha256": "450db0007883b7a319d562b6824779a2455fe0a43e80dccf5b6da92715053554"
+  }
+}

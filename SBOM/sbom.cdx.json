@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/martinh/libconfuse"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "ISC"
+          }
+        }
+      ],
+      "name": "libconfuse",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libconfuse"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.3-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "450db0007883b7a319d562b6824779a2455fe0a43e80dccf5b6da92715053554"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "24f46a6ab47346d75414586f587f23c31d3794975ebb6ff04f73fdece4e62b12"
+        }
+      ],
+      "purl": "pkg:rpm/libconfuse@3.3-1",
+      "type": "library",
+      "version": "3.3-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3a59ded20bc652eaa8e6261ab46f7e483bc13dad79263c15af42ecbb329707b8"
+        }
+      ],
+      "name": "confuse-3.3.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/martinh/libconfuse/releases/download/v3.3/confuse-3.3.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "confuse-3.3.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "962c5aff84c7c3e58d1daeb3418e1d694942428b6cd7414ddd2557c501f38615"
+        }
+      ],
+      "name": "d73777c2c3566fb2647727bb56d9a2295b81669b.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "d73777c2c3566fb2647727bb56d9a2295b81669b.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "d73777c2c3566fb2647727bb56d9a2295b81669b.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/martinh/libconfuse"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "ISC"
+          }
+        }
+      ],
+      "name": "libconfuse",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libconfuse"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.3-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "450db0007883b7a319d562b6824779a2455fe0a43e80dccf5b6da92715053554"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "24f46a6ab47346d75414586f587f23c31d3794975ebb6ff04f73fdece4e62b12"
+        }
+      ],
+      "purl": "pkg:rpm/libconfuse@3.3-1",
+      "type": "library",
+      "version": "3.3-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

@@ -1,0 +1,121 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:martinh:libconfuse:*:*:*:*:*:*:*:*",
+      "reason": "github martinh/libconfuse"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:libconfuse:libconfuse:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "check-devel",
+      "gcc",
+      "make",
+      "perl",
+      "pkgconfig"
+    ],
+    "Requires": [
+      "libconfuse(x86-64) = 3.3-1",
+      "pkgconfig"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/libconfuse@3.3-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "24f46a6ab47346d75414586f587f23c31d3794975ebb6ff04f73fdece4e62b12",
+  "metadata_format": 2,
+  "package_dir": "libconfuse",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/libconfuse.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "confuse-3.3.tar.gz",
+        "gost12": "4537d719830144b0fd1a60ceb75fdf9b48c4d7ea20d1169bce0d2044fc1a3cd8",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "confuse-3.3.tar.gz",
+        "remote_url": "https://github.com/martinh/libconfuse/releases/download/v3.3/confuse-3.3.tar.gz",
+        "sha256": "3a59ded20bc652eaa8e6261ab46f7e483bc13dad79263c15af42ecbb329707b8",
+        "size": 775369,
+        "token": "https://github.com/martinh/libconfuse/releases/download/v3.3/confuse-3.3.tar.gz",
+        "wanted": "confuse-3.3.tar.gz"
+      },
+      {
+        "dst_name": "d73777c2c3566fb2647727bb56d9a2295b81669b.patch",
+        "gost12": "5136c793a52a53608c3489decdf13c2f0753b0130e618dba0d7df3447aa14606",
+        "index": 0,
+        "kind": "Patch",
+        "pool_path": "d73777c2c3566fb2647727bb56d9a2295b81669b.patch",
+        "remote_url": null,
+        "sha256": "962c5aff84c7c3e58d1daeb3418e1d694942428b6cd7414ddd2557c501f38615",
+        "size": 691,
+        "token": "d73777c2c3566fb2647727bb56d9a2295b81669b.patch",
+        "wanted": "d73777c2c3566fb2647727bb56d9a2295b81669b.patch"
+      }
+    ],
+    "patches_total": 1,
+    "sources_total": 1,
+    "total": 2
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "3.3-1",
+    "gost12": "195ed9d876d19af5b1ac4a608b00d325e0d726e6fa00041acea3748fcede7ec0",
+    "license": "ISC",
+    "name_tag": "libconfuse",
+    "preprocessed_sha256": "384552e32435ddc79c30e06471808d1e836b69ab4fbff56092cd32ceacfa3a65",
+    "release": "1",
+    "sha256": "450db0007883b7a319d562b6824779a2455fe0a43e80dccf5b6da92715053554",
+    "summary": "Configuration file parser library",
+    "url": "https://github.com/martinh/libconfuse",
+    "version": "3.3"
+  },
+  "upstream_hints": {
+    "github": [
+      "martinh/libconfuse"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}

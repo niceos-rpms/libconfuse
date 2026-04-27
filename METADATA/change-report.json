@@ -1,0 +1,64 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "libconfuse",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "3.3-1",
+        "old": "3.3-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "libconfuse",
+        "old": "libconfuse"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "3.3",
+        "old": "3.3"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 2,
+      "old_total": 2,
+      "removed": [],
+      "unchanged": [
+        "confuse-3.3.tar.gz",
+        "d73777c2c3566fb2647727bb56d9a2295b81669b.patch"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "450db0007883b7a319d562b6824779a2455fe0a43e80dccf5b6da92715053554",
+      "exists_in_core": true,
+      "new_sha256": "450db0007883b7a319d562b6824779a2455fe0a43e80dccf5b6da92715053554",
+      "old_lock_sha256": "450db0007883b7a319d562b6824779a2455fe0a43e80dccf5b6da92715053554"
+    },
+    "spec_file": "libconfuse.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "libconfuse",
+  "run_id": "20260427T175349Z"
+}
