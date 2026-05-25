@@ -27,11 +27,11 @@
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "b49e6ef91756a09a9247a0f409d51478246b4d2b7da048a21f5c48040f83bd4b"
+          "value": "21ab540d9cf01060fe54bd2b9c52506b59d238e54e02bca653ef250c900aa3bd"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "b85684ecdc01602637fd0b262bba125ad6a928458d51ae8de7e02e026f509fb3"
+          "value": "03babab807dd2be252f05b1de1fab6012db367ab88ec81ebbeafda913903618d"
         }
       ],
       "purl": "pkg:rpm/libconfuse@3.3-1",
@@ -122,11 +122,11 @@
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "b49e6ef91756a09a9247a0f409d51478246b4d2b7da048a21f5c48040f83bd4b"
+          "value": "21ab540d9cf01060fe54bd2b9c52506b59d238e54e02bca653ef250c900aa3bd"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "b85684ecdc01602637fd0b262bba125ad6a928458d51ae8de7e02e026f509fb3"
+          "value": "03babab807dd2be252f05b1de1fab6012db367ab88ec81ebbeafda913903618d"
         }
       ],
       "purl": "pkg:rpm/libconfuse@3.3-1",

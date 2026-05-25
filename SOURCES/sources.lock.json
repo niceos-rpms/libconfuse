@@ -47,8 +47,8 @@
   },
   "spec": {
     "file": "libconfuse.spec",
-    "gost12": "55d7843bc2829e9850f0bf48139586adefa0fff8b9712a0acecca03c8e01cbef",
-    "preprocessed_sha256": "684014f5c164f7509e5bb45e62f668285e1ca8e75cbde5dcb74c66d94030c4ca",
-    "sha256": "b49e6ef91756a09a9247a0f409d51478246b4d2b7da048a21f5c48040f83bd4b"
+    "gost12": "3cf923a5453d1e8b95b04062b5e0d69e03b6caaf49bbdbf4e82a0cd2b91e504c",
+    "preprocessed_sha256": "6a0f8a9461e8ccc4547314ed50c67a352a6c7719dd0fc68db35fc89ded3dd4de",
+    "sha256": "21ab540d9cf01060fe54bd2b9c52506b59d238e54e02bca653ef250c900aa3bd"
   }
 }
