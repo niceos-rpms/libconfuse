@@ -1,5 +1,9 @@
 {
-  "actions": [],
+  "actions": [
+    "source_added:confuse-3.3.tar.gz",
+    "lock_written",
+    "metadata_written"
+  ],
   "diff": {
     "package": "libconfuse",
     "package_fields": {
@@ -43,10 +47,10 @@
     },
     "spec": {
       "changed_vs_dst": false,
-      "changed_vs_lock": false,
-      "dst_sha256": "450db0007883b7a319d562b6824779a2455fe0a43e80dccf5b6da92715053554",
+      "changed_vs_lock": true,
+      "dst_sha256": "b49e6ef91756a09a9247a0f409d51478246b4d2b7da048a21f5c48040f83bd4b",
       "exists_in_core": true,
-      "new_sha256": "450db0007883b7a319d562b6824779a2455fe0a43e80dccf5b6da92715053554",
+      "new_sha256": "b49e6ef91756a09a9247a0f409d51478246b4d2b7da048a21f5c48040f83bd4b",
       "old_lock_sha256": "450db0007883b7a319d562b6824779a2455fe0a43e80dccf5b6da92715053554"
     },
     "spec_file": "libconfuse.spec",
@@ -60,5 +64,5 @@
   },
   "mode": "update",
   "package": "libconfuse",
-  "run_id": "20260427T175349Z"
+  "run_id": "20260525T193542Z"
 }

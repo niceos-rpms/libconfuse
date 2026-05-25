@@ -40,13 +40,13 @@
     }
   },
   "last_diff_summary": {
-    "has_changes": false,
+    "has_changes": true,
     "sources_added": 0,
     "sources_changed_same_name": 0,
     "sources_removed": 0,
-    "spec_changed": false
+    "spec_changed": true
   },
-  "lock_sha256": "24f46a6ab47346d75414586f587f23c31d3794975ebb6ff04f73fdece4e62b12",
+  "lock_sha256": "b85684ecdc01602637fd0b262bba125ad6a928458d51ae8de7e02e026f509fb3",
   "metadata_format": 2,
   "package_dir": "libconfuse",
   "package_dir_policy": "spec-basename",
@@ -99,12 +99,12 @@
   "spec": {
     "epoch": null,
     "evr": "3.3-1",
-    "gost12": "195ed9d876d19af5b1ac4a608b00d325e0d726e6fa00041acea3748fcede7ec0",
+    "gost12": "55d7843bc2829e9850f0bf48139586adefa0fff8b9712a0acecca03c8e01cbef",
     "license": "ISC",
     "name_tag": "libconfuse",
-    "preprocessed_sha256": "384552e32435ddc79c30e06471808d1e836b69ab4fbff56092cd32ceacfa3a65",
+    "preprocessed_sha256": "684014f5c164f7509e5bb45e62f668285e1ca8e75cbde5dcb74c66d94030c4ca",
     "release": "1",
-    "sha256": "450db0007883b7a319d562b6824779a2455fe0a43e80dccf5b6da92715053554",
+    "sha256": "b49e6ef91756a09a9247a0f409d51478246b4d2b7da048a21f5c48040f83bd4b",
     "summary": "Configuration file parser library",
     "url": "https://github.com/martinh/libconfuse",
     "version": "3.3"
