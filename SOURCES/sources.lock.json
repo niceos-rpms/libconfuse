@@ -35,7 +35,7 @@
     "dir": "libconfuse",
     "dir_policy": "spec-basename",
     "epoch": null,
-    "evr": "3.3-1",
+    "evr": "3.3-2",
     "name": "libconfuse",
     "release": "1",
     "version": "3.3"

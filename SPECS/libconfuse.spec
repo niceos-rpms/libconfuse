@@ -1,6 +1,6 @@
 Name:           libconfuse
 Version:        3.3
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        Configuration file parser library
 Summary(ru):    Библиотека парсинга конфигурационных файлов
 License:        ISC
@@ -13,8 +13,7 @@ Distribution:   NiceOS.Core
 BugURL:         https://bugs.niceos.ru/
 VCS:            https://specs.niceos.ru/rmps/%{name}
 
-# RU: Патч.
-# EN: Patch.
+# CVE-2022-40320: heap-based buffer over-read in cfg_tilde_expand()
 Patch0:         d73777c2c3566fb2647727bb56d9a2295b81669b.patch
 
 BuildRequires:  check-devel
@@ -54,7 +53,7 @@ Development headers and pkg-config files for %{name}.
 %prep
 %setup -q -n confuse-%{version}
 perl -pi.orig -e 's|confuse.h|../src/confuse.h|g' tests/check_confuse.c
-%patch0 -p0
+%patch 0
 
 %build
 %configure \
@@ -102,5 +101,7 @@ rm -rf %{buildroot}%{_datadir}/doc/confuse
 %{_libdir}/pkgconfig/libconfuse.pc
 
 %changelog
+* Sun May 24 2026 Stanislav Belikov <niceos@ncsgp.ru> - 3.3-2
+- Fix CVE-2022-40320
 * Wed Jan 28 2026 NiceOS Team <niceos@ncsgp.ru> - 3.3-1
 - Initial build for NiceOS (Первая сборка для НАЙС.ОС)
